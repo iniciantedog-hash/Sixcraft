@@ -1,0 +1,2 @@
+# Sixcraft
+Server de minecraft 
